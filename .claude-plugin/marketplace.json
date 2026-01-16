@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ai-news-tracker",
+  "owner": {
+    "name": "Local"
+  },
+  "metadata": {
+    "description": "Local marketplace for ai-news-tracker",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ai-news-tracker",
+      "description": "Track AI model updates and related papers, writing plain-language Markdown reports.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/ai-news-tracker"
+      ]
+    }
+  ]
+}
